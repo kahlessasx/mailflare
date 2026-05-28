@@ -2,7 +2,7 @@
 
 A self-hosted, AI-powered email inbox with custom domains, powered by Cloudflare
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/hieunc229/mailflare)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/kahlessasx/mailflare)
 
 ![](/screenshot.png)
 
@@ -75,9 +75,9 @@ curl -X POST http://localhost:3000/api/seed
 ### One-click Cloudflare deploy
 
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/hieunc229/mailflare)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/kahlessasx/mailflare)
 
-Publish this repository to GitHub, then replace `hieunc229/mailflare` in the button at the top of this README with the public repository path.
+Publish this repository to GitHub, then replace `kahlessasx/mailflare` in the button at the top of this README with the public repository path.
 
 The deploy flow reads `wrangler.jsonc`, provisions the Worker bindings, prompts for values from `.dev.vars.example`, runs D1 migrations, builds the OpenNext Worker, and deploys it.
 
